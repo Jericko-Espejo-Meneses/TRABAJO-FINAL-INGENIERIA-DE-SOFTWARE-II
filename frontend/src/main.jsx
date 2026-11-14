@@ -1,6 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import { BrowserRouter } from 'react-router-dom';
+import { HashRouter } from 'react-router-dom';
 import App from './App';
 import { getServices } from './core/container';
 import { CartStore } from './cart/CartStore';
@@ -18,9 +18,9 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     <ServicesProvider services={services}>
       <AuthProvider>
         <CartProvider store={cartStore}>
-          <BrowserRouter>
+          <HashRouter>
             <App />
-          </BrowserRouter>
+          </HashRouter>
         </CartProvider>
       </AuthProvider>
     </ServicesProvider>

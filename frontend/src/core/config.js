@@ -1,5 +1,5 @@
 // Singleton de configuración: una sola fuente de verdad para toda la app.
-const rawApiUrl = (import.meta.env.VITE_API_URL ?? 'https://ingsoft-backend-1.onrender.com/api').trim();
+const rawApiUrl = (import.meta.env.VITE_API_URL ?? 'https://healthexpressbackend.onrender.com/api').trim();
 const trimmedApiUrl = rawApiUrl.replace(/\/+$/, '');
 const apiUrl = trimmedApiUrl.endsWith('/api') || trimmedApiUrl.endsWith('/api/v1')
   ? trimmedApiUrl
